@@ -23,8 +23,8 @@
         <node-version>v18.12.1</node-version>
         <npm-version>9.1.1</npm-version>
 
-        <judo-meta-jsl-version>1.0.3.20261206_041637_7ba474e8_develop</judo-meta-jsl-version>
-        <judo-tatami-jsl-version>1.1.4.20261207_170217_6ffb0127_develop</judo-tatami-jsl-version>
+        <judo-meta-jsl-version>1.0.3.20261209_042040_d2aba268_develop</judo-meta-jsl-version>
+        <judo-tatami-jsl-version>1.1.4.20261209_142647_f3b407ab_develop</judo-tatami-jsl-version>
     </properties>
 
     <dependencies>
