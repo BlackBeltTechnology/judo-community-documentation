@@ -8,6 +8,14 @@
     <name>JUDO Community Documentation</name>
     <description>Documentation for the JUDO Community Projects</description>
 
+    <licenses>
+        <license>
+            <distribution>repo</distribution>
+            <name>Eclipse Public License 2.0</name>
+            <url>https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt</url>
+        </license>
+    </licenses>
+
     <properties>
         <revision>1.0.0-SNAPSHOT</revision>
         <maven>3.9.4</maven>

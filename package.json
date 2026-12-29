@@ -11,7 +11,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "EPL-2.0",
   "dependencies": {
     "@antora/lunr-extension": "^1.0.0-alpha.8",
     "asciidoctor-kroki": "^0.16.0",
