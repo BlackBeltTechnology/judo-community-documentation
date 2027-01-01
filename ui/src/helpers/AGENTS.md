@@ -11,5 +11,5 @@ Handlebars helper functions of the documentation UI. Each file exports one funct
 | `ne.js` | Handlebars `ne` helper: `a !== b`, strict inequality. Negation of `eq.js`. |
 | `not.js` | Returns `!val`. Every falsy value, including `0` and `''`, gives boolean true. |
 | `or.js` | Handlebars `or` helper, mirror of `and.js`. Three arguments return `args[0] || args[1]`. Fewer than three throw `Error`. More: pops the options and returns `some` truthy. |
-| `relativize.js` | `relativize(to, from, ctx)` makes site-absolute `to` relative to page `from`. Legacy two-argument call reads `from` from `ctx.data.root.page.url`. Keeps the `#hash`; falsy `to` gives `#`. |
+| `relativize.js` | `relativize(to, from, ctx)` makes site-absolute `to` relative to page `from`. Without `ctx` (two arguments) the second argument is the context and `from` is `ctx.data.root.page.url`; passing `from` explicitly is the legacy form. Keeps the `#hash`; falsy `to` gives `#`. |
 | `year.js` | Returns the current year as a string from `new Date().getFullYear()`. Ignores its arguments; evaluated on each call. |
