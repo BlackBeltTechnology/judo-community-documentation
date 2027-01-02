@@ -1,0 +1,14 @@
+[
+  {
+    "path": "src/main/resources",
+    "reason": "Shipped as it is, a file here would become part of the product: published website"
+  },
+  {
+    "path": "ui/src/css/font-awesome",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "ui/src/js/vendor",
+    "reason": "Third-party files, not maintained here"
+  }
+]
